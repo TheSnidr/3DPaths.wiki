@@ -1,6 +1,8 @@
 YouTube video link: https://www.youtube.com/watch?v=Gfm1zTIp8BU
+
 GameMaker's path system is very useful, but it has a severe limitation if you want to use it for 3D games; it only works in two dimensions.
 In this video I show you how you can recreate the built-in path system, and then extend it to work in any number of dimensions (though, I'm not sure why you'd need more than three).
+
 It starts with the basics of quadratic interpolation, showing how it is the same as doing two levels of linear interpolation. Then it shows how to create a functional struct that will contain the entire path system.
 
 One thing everyone who's ever tried making a custom quadratic interpolation path system will be familiar with, is that a point following the resulting path at a constant path speed will not actually move at a constant speed. Instead, it will speed up and slow down at different points in the path. This is courtesy of how quadratic interpolation works, and it's a suprisingly difficult problem to solve mathematically.
