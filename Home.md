@@ -1,5 +1,7 @@
 YouTube video link: https://www.youtube.com/watch?v=Gfm1zTIp8BU
 
+GMC topic: https://forum.yoyogames.com/index.php?threads/making-a-3d-path-system.85967/
+
 GameMaker's path system is very useful, but it has a severe limitation if you want to use it for 3D games; it only works in two dimensions.
 In this video I show you how you can recreate the built-in path system, and then extend it to work in any number of dimensions (though, I'm not sure why you'd need more than three).
 
